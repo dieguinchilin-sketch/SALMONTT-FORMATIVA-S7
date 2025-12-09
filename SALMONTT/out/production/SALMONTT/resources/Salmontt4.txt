@@ -1,0 +1,5 @@
+Centro Isla Huapi;Calbuco;1200
+Centro Fiordo Azul;Puerto Montt;950
+Centro Canal Chacao;Ancud;2100
+Centro Golfo de Penas;Aysén;3050
+Centro Bahía Ilque;Puerto Montt;1800
